@@ -1,0 +1,22 @@
+<app-product-list></app-product-list>
+<div>
+    CART ITEMS
+  <img src="https://cdn3.vectorstock.com/i/1000x1000/92/52/buying-cart-laptop-technology-design-vector-11919252.jpg" width="100px" height="75px" alt="CART ITEMS" font-family="Arial"/>
+  
+  @for(item of cartService.getItems(); track item.id){
+  <div class="cart-item">
+    <h3>Item Name: {{ item.name }}</h3>
+    <p>Price: {{ item.price }}</p>
+    <p>Quantity: {{ item.Quantity }}</p>
+    <div style="display: flex; gap: 10px">
+      <button (click)="deleteFromCart(item)">Remove</button>
+      <button (click)="cartService.incrementQuantity(item.id)">+</button>
+      <button (click)="cartService.decrementQuantity(item.id)">-</button>
+    </div>
+  </div>
+  }
+</div>
+
+<div style="padding: 20px">
+  <h1>Total: {{ cartService.getTotal() }}</h1>
+</div>

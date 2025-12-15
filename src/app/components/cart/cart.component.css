@@ -1,0 +1,10 @@
+.cart-item {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0, 2);
+  color: blue;
+  background-color: rgba(177, 176, 177, 0.912);
+ 
+}

@@ -1,0 +1,45 @@
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 4 items in the first row */
+  grid-gap: 30px;
+  background-color: rgb(0, 0, 0);
+}
+
+.product {
+  border: 1px solid #666;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+
+  /* Center content inside the product card */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the image horizontally */
+  text-align: center;
+}
+
+.product h3 {
+  margin-top: 0;
+  font-size: medium;
+}
+
+.product img {
+  height: 400px;
+  width: 300px;
+  object-fit: fill;
+  display: block; /* Removes extra spacing below images */
+}
+
+.product button {
+  background-color: #14a3a1;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product button:hover {
+  background-color: rgba(73, 233, 215, 0.811);
+}
